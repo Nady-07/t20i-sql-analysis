@@ -5,7 +5,7 @@
 ![Matches](https://img.shields.io/badge/MATCHES-122_(2024)-3D3D3D?style=flat-square&labelColor=1D1D1D)
 ![License](https://img.shields.io/badge/LICENSE-MIT-3D3D3D?style=flat-square&labelColor=1D1D1D)
 
-[Live Portfolio ↗](https://nady-07.github.io/portfolio/#portfolio) · [LinkedIn](https://www.linkedin.com/in/mohamed-alnady-52b87123b)
+[Live Portfolio ↗](https://mohamedalnady.com/#portfolio) · [LinkedIn](https://www.linkedin.com/in/mohamed-alnady-52b87123b)
 
 Ten business-style questions answered with T-SQL on **122 men's T20 international matches played in 2024** (11 Jan – 16 Nov), including the T20 World Cup in the USA & West Indies.
 
@@ -198,4 +198,4 @@ Licensed under the [MIT License](./LICENSE).
 ---
 
 **Mohamed Al Nady** — *Data & Business Intelligence Analyst*  
-[Live Portfolio ↗](https://nady-07.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/mohamed-alnady-52b87123b) · [Email](mailto:mohamednady0@outlook.com) · [GitHub](https://github.com/Nady-07)
+[Live Portfolio ↗](https://mohamedalnady.com/) · [LinkedIn](https://www.linkedin.com/in/mohamed-alnady-52b87123b) · [Email](mailto:mohamednady0@outlook.com) · [GitHub](https://github.com/Nady-07)
